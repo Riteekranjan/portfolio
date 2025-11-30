@@ -8,11 +8,11 @@ return (
     <section ref={scrollTab} className='home'>
         <div className="content">
             <div className="name">
-                MY NAME IS <span>LUNDEV</span>
+                MY NAME IS <span>Riteek Ranjan</span>
             </div>
             <div className="des">
                 {/* 30 */}
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores officiis beatae repellendus rem ullam, ipsam nemo dolorem dolorum illo laborum. Ea sed dolor ab qui, doloremque accusantium esse blanditiis possimus!
+                Dedicated computer science student with a strong passion for technology and a drive to innovate. always eager to learn new skills and grab opportunities to enhance my knowledge and skill in the ever-evolving field of computer science.
             </div>
             
             <a href="/democv.pdf" target="_blank" rel="noopener noreferrer" className='animation active '>
@@ -23,9 +23,9 @@ return (
             <div className="card">
                 <img src="/avatar.jpg" alt="" />
                 <div className="info">
-                    <div>Developer</div>
+                    <div>Developer/Coder</div>
                     <div>VietNamese</div>
-                    <div>03/12</div>
+                    <div>01/2003</div>
                     <div>Male</div>
                 </div>
             </div>

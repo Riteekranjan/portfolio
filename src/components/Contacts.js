@@ -5,13 +5,14 @@ function Contacts() {
 const [listContacts] = useState([
   {
     title: 'Phone Number',
-    value: '+84123XXX'
+    value: '+919262866651'
   },{
     title: 'Email',
-    value: 'hohoang.dev@gmail.com'
-  },{
-    title: 'Instagram',
-    value: '@lundev.web'
+    value: 'RiteekRanjan9262@gmail.com'
+  },
+  {
+    title: 'LinkedIn',
+    value: 'https://www.linkedin.com/feed/'
   }
 ])
 const divs = useRef([]);

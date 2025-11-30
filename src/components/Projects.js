@@ -7,24 +7,24 @@ function Projects() {
 const [listProjects] = useState([
   {
     name: 'Project Real-time chating in website',
-    des: 'Eu voluptate sit do labore consectetur in ad esse qui laborum ad eiusmod. Esse ea velit culpa exercitation anim enim reprehenderit. Fugiat nostrud non dolore aliquip quis in ea amet duis.',
-    mission: 'Back-end Developer, system analysis and design',
-    language: 'HTML5, CSS3, React JS, SockerIO,...',
+    des: 'It provides real-time communication between users with a clean, responsive interface. The frontend is built with React and styled using HTML & CSS, while the backend uses Node.js with Socket.io to enable instant message delivery without page refresh.',
+    mission: 'Front-end Developer,Back-end Developer, system analysis and design',
+    language: 'HTML5, CSS3, React JS, SockerIO,NodeJs',
     images: '/project1.PNG'
   },
   {
-    name: 'Project Real-time chating in website',
-    des: 'Eu voluptate sit do labore consectetur in ad esse qui laborum ad eiusmod. Esse ea velit culpa exercitation anim enim reprehenderit. Fugiat nostrud non dolore aliquip quis in ea amet duis.',
-    mission: 'Back-end Developer, system analysis and design',
-    language: 'HTML5, CSS3, React JS, SockerIO,...',
+    name: 'Fast & Reliable Courier Delivery Platform',
+    des: 'This Courier Service Website is a modern and efficient delivery platform designed to simplify parcel booking and shipment tracking. The website features real-time live tracking, allowing users to monitor their parcels at every stage of the delivery process',
+    mission: 'Front-end Developer,Back-end Developer',
+    language: 'HTML5, CSS3, JavaScript, React JS,nextJS,MongoDB',
     images: '/project2.PNG'
   },
   {
-    name: 'Project Real-time chating in website',
-    des: 'Eu voluptate sit do labore consectetur in ad esse qui laborum ad eiusmod. Esse ea velit culpa exercitation anim enim reprehenderit. Fugiat nostrud non dolore aliquip quis in ea amet duis.',
-    mission: 'Back-end Developer, system analysis and design',
-    language: 'HTML5, CSS3, React JS, SockerIO,...',
-    images: '/project2.PNG'
+    name: 'To-Do List website',
+    des: 'This To-Do Application is a simple and efficient task-management tool designed to help users organize their daily activities. It allows users to add, edit, delete, and mark tasks as completed, ensuring a smooth and productive workflow.',
+    mission: 'Front-end, Back-end Developer',
+    language: 'HTML5, CSS3, React JS, nexJS,MongoDB',
+    images: '/project3.PNG'
   },
 
 ]);
@@ -38,7 +38,7 @@ CustomHook(scrollTab, divs);
        </div>
        <div className="des" ref={(el) => el && divs.current.push(el)}>
         {/* 20 */}
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam perspiciatis quae veniam amet nesciunt voluptatibus quis consectetur consequatur quisquam harum.
+        Making projects bridges theory and practice, forcing you to solve real-world constraints and understand user needs through practical, hands-on development
        </div>
        <div className="list">
         {
