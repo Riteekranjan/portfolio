@@ -24,7 +24,7 @@ return (
                 <img src="/avatar.jpg" alt="" />
                 <div className="info">
                     <div>Developer/Coder</div>
-                    <div>VietNamese</div>
+                    <div>Riteek Ranjan</div>
                     <div>01/2003</div>
                     <div>Male</div>
                 </div>
